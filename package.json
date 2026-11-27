@@ -1,0 +1,1 @@
+{ "name": "notebase", "version": "1.0.0", "description": "Markdown knowledge base: renderer written from scratch, wiki links, backlinks, tag index and ranked search.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8770" }, "license": "MIT" }

@@ -1,0 +1,15 @@
+:root{--bg:#f5f1ea;--side:#ebe5d8;--card:#fffdf8;--ink:#26221b;--mut:#867d6d;--line:#ddd4c2;--a:#7c3aed;--b:#c026d3;--code:#f1ebdd}
+[data-theme=dark]{--bg:#16131d;--side:#1d1927;--card:#1c1826;--ink:#ece8f6;--mut:#9a92af;--line:#2d2740;--a:#a78bfa;--b:#e879f9;--code:#141120}
+*{box-sizing:border-box}body{margin:0;display:grid;grid-template-columns:260px 1fr;min-height:100vh;background:var(--bg);color:var(--ink);font:15px/1.6 Figtree,sans-serif}
+aside{background:var(--side);padding:22px 18px;border-right:1px solid var(--line);position:relative}.brand{font:700 26px Newsreader,serif;font-style:italic;margin-bottom:14px;color:var(--a)}
+#q{width:100%;background:var(--card);border:1px solid var(--line);color:var(--ink);padding:8px 12px;border-radius:8px;font:inherit;outline:0}#q:focus{border-color:var(--a)}
+nav{margin:14px 0}nav a{display:block;padding:5px 10px;border-radius:6px;color:var(--ink);text-decoration:none}nav a:hover{background:var(--card)}nav a.on{background:var(--a);color:#fff}nav small{color:var(--mut);float:right}
+h4{font:600 11px Figtree;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:22px 0 8px}.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:12px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:2px 10px;cursor:pointer}
+#theme{position:absolute;bottom:18px;left:18px;width:36px;height:34px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+main{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;padding:34px 44px;align-items:start}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px 38px;min-height:480px}article h1{font:700 38px/1.15 Newsreader,serif;margin:0 0 14px}article h2{font:700 24px Newsreader,serif}
+article a{color:var(--a);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--a) 40%,transparent)}article a.missing{color:#e11d48;border-bottom-style:dashed}
+article code{background:var(--code);padding:1px 6px;border-radius:4px;font:13px 'Fira Code',monospace}article pre{background:var(--code);padding:14px 16px;border-radius:10px;overflow:auto}article pre code{padding:0}
+blockquote{margin:16px 0;padding:2px 18px;border-left:4px solid var(--b);color:var(--mut);font:italic 500 18px Newsreader,serif}.task{list-style:none;margin-left:-20px}
+#side h4:first-child{margin-top:0}#side a{display:block;color:var(--ink);text-decoration:none;padding:4px 0}#side p{color:var(--mut);font-size:13px;margin:4px 0}#side .s{color:var(--mut);font-size:12px}
+@media(max-width:900px){body{grid-template-columns:1fr}main{grid-template-columns:1fr;padding:16px}aside{border-right:0}}
